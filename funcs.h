@@ -1,0 +1,13 @@
+void printBoard(int arr[24][24]);
+void showRules();
+int addP1move(int arr[24][24], int p1i, int p1j);
+int addP2move(int arr[24][24], int p2i, int p2j);
+void gameOver(int winner, int loser, char* winnerName, char* loserName, char* mode);
+void viewHistory();
+void showCMDs();
+int min(int x, int y);
+void resetBoard(int arr[24][24]);
+void checkCreateLinks(int arr[24][24], int x, int y, int player);
+void clearArray(int m, int n, int array[m][n]);
+int checkWin1(int arr[24][24], int x, int y, int player);
+int checkWin2(int arr[24][24], int x, int y, int player);
